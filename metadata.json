@@ -1,0 +1,6 @@
+{
+  "name": "遠距醫療與健康管理期末報告",
+  "description": "長榮大學醫務管理學系學生劉丞崴的2026年期末報告網站，指導教授張祐倉。展示遠距醫療智慧化掛號、健保卡讀取及後台管理系統。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
